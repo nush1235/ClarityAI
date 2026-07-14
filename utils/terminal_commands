@@ -1,0 +1,3 @@
+cd C:\Users\madha\Desktop\ClarityAI
+.\venv\Scripts\Activate.ps1
+python app.py
