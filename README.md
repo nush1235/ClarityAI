@@ -73,4 +73,4 @@ python app.py
 
 ## Status
 
-🚧 The project is currently under development, with additional features and improvements being added.
+The project is currently under development, with additional features and improvements being added.
