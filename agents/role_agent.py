@@ -24,7 +24,7 @@ Work Mode: {state["work_mode"]}
 
     response = llm.invoke(prompt)
 
-    print("\n===== Role Recommendation Response =====")
+    print("\n== Role Recommendation Response ==")
     print(response.content)
     print("========================================\n")
 

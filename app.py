@@ -6,7 +6,7 @@ from agents.role_agent import recommend_roles
 from agents.cv_agent import parse_resume
 
 
-print("========== CareerPilot AI ==========")
+print("== CareerPilot AI ==")
 print("1. Enter details manually")
 print("2. Upload Resume (PDF/ Docx)")
 
@@ -27,9 +27,9 @@ else:
     exit()
 
 
-# -----------------------------
+
 # Profile Analysis
-# -----------------------------
+
 
 state = analyze_profile(state)
 
@@ -39,9 +39,9 @@ print(f"Missing Fields: {state['missing_fields']}")
 print(f"Assumptions: {state['assumptions']}")
 
 
-# -----------------------------
+
 # Role Recommendation
-# -----------------------------
+
 
 if state["profile_valid"]:
 
