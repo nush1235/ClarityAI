@@ -26,9 +26,16 @@ Work Mode: {state["work_mode"]}
 
     print("\n== Role Recommendation Response ==")
     print(response.content)
-    print("========================================\n")
+    print("\n")
 
-    result = json.loads(response.content)
+    cleaned = (
+        response.content
+        .replace("```json", "")
+        .replace("```", "")
+        .strip()
+    )
+
+    result = json.loads(cleaned)
 
     state["recommended_roles"] = result["recommended_roles"]
 
