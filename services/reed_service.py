@@ -1,10 +1,21 @@
 import os
+import os
 import requests
 from requests.auth import HTTPBasicAuth
 from dotenv import load_dotenv
+from pathlib import Path
 
-load_dotenv()
+env_path = Path(__file__).resolve().parent.parent / ".env"
+
+print("Looking for .env at:", env_path)
+
+loaded = load_dotenv(dotenv_path=env_path)
+
+print("Dotenv loaded:", loaded)
+
 API_KEY = os.getenv("REED_API_KEY")
+
+print("API Key Loaded:", API_KEY)
 
 BASE_URL = "https://www.reed.co.uk/api/1.0/search"
 
