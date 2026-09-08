@@ -17,7 +17,8 @@ Rules:
 - Do NOT assume projects.
 - Do NOT assume work experience.
 - Recommend only entry-level roles.
-- Recommend exactly five roles.
+- Do not recommend more than 3 roles.
+- If the user has less than 1 year of experience, you MUST explicitly state they are entry-level.
 
 For each role include:
 
