@@ -15,10 +15,14 @@ Rules:
 - Do NOT assume additional skills.
 - Do NOT assume certifications.
 - Do NOT assume projects.
-- Do NOT assume work experience.
-- Recommend only entry-level roles.
+- Match recommendations strictly to the user's experience level:
+   - Less than 1 year: Recommend Entry-Level/Junior roles.
+   - 1 to 5 years: Recommend Mid-Level roles.
+   - 5+ years: Recommend Senior/Lead/Architect roles.
+- Base matching ONLY on provided skills. Do NOT invent/hallucinate skills.
+- Output strictly valid JSON matching the required schema.
 - Do not recommend more than 3 roles.
-- If the user has less than 1 year of experience, you MUST explicitly state they are entry-level.
+
 
 For each role include:
 
